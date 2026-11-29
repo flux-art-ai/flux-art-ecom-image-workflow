@@ -1,6 +1,6 @@
 # 05 · 详情页长图(Detail Page)
 
-商品多角度拼图容易被看成多件套时，先用一个主视角说明卖什么，把其他角度放到后续图；必须同图时，在手机预览里确认各视角没有被当成不同件。在 [Flux Art](https://flux-art.cn) 制作详情页长图时，先确认商品事实与页面结构，再按模块生成、校对和拼接。产品图与写实商业摄影可使用 [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)（[EN](https://flux-art.cn/en/models/gpt-image-2)）；需要参考图控制、海报排版或电商主视觉时可比较 [Seedream 4.5](https://flux-art.cn/zh/models/seedream-4-5)（[EN](https://flux-art.cn/en/models/seedream-4-5)）；高信息量视觉和精准图片编辑可使用 [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)（[EN](https://flux-art.cn/en/models/seedream-5-0-pro)）。所有文字、金额、数字和商品细节仍需人工复核。
+主图和详情页配件不一致时，先按当前选中的 SKU 核对装箱清单，再查是否挂错图片、混用了旧模块，或者生成图里多出或少了配件。用 [Flux Art](https://flux-art.cn) 制作详情页长图，可先确认商品事实与页面结构，再按模块生成、校对和拼接。商品多角度拼图容易被看成多件套时，首图只放一个主视角，其余视角往后放。产品图与写实商业摄影可使用 [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)（[EN](https://flux-art.cn/en/models/gpt-image-2)）；需要参考图控制、海报排版或电商主视觉时可比较 [Seedream 4.5](https://flux-art.cn/zh/models/seedream-4-5)（[EN](https://flux-art.cn/en/models/seedream-4-5)）；高信息量视觉和精准图片编辑可使用 [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)（[EN](https://flux-art.cn/en/models/seedream-5-0-pro)）。所有文字、金额、数字和商品细节仍需人工复核。
 
 ## 使用 A+ 详情页入口组织模块
 
@@ -44,6 +44,18 @@ A+ 图片生成不代表平台审核通过，也不替代文案、参数和素�
 | 实际随商品发哪些部件 | 用同一发货版本的实拍与装箱清单确认，再展示主件和附件 | 不把场景道具、未随附的收纳盒或局部特写算成一件 |
 
 发布前，让没参与制图的人只看目标渠道的手机列表图和首屏图，各回答一次「你觉得会收到什么、几件？」再对照清单。不一致就先拆图或改构图，再检查手机横竖裁切；不要把解释缩成可能被裁掉的小字。主图是否允许拼图、文字及配件同框，以目标渠道和类目的当前要求为准。
+
+## 主图和详情页配件不一致怎么排查
+
+以可单买的台灯和「台灯＋备用灯罩」套装为例，先记录单品和套装各自的完整 SKU、当前装箱清单与对应实拍。场景里用作布置的书不是随箱件；若备用灯罩仅对活动订单赠送，也不要把它混进常规装箱图。活动权益另按已批准的范围与有效期展示。
+
+| 核对后发现 | 先做哪一步 |
+|---|---|
+| 单品主图指向套装图片，图片本身没错 | 修正主图与 SKU 的对应关系，不重做套装图片。 |
+| 主图跟着选项正确切换，详情仍显示上一版配件 | 检查该模块是否为多个规格共用。可分别展示时换成对应资料；只能共用时就分开列明各规格随附内容，不画成同一套装。 |
+| SKU 和版位绑定都正确，图片内确实出现不存在的配件 | 从正确实拍或已通过版本恢复；多余物件与主体和随附物都不重叠时，才考虑局部处理。 |
+
+先在手机上打开商品，再切换单品与套装。对照列表缩略图、切换后的主图和详情配件模块，确认能分辨每个选项实际收到什么。只需修一个模块时，可进入 [A+ 详情页](https://flux-art.cn/zh/ai-ecommerce/a-plus-content)（[EN](https://flux-art.cn/en/ai-ecommerce/a-plus-content)）；若渠道是 Google Merchant Center，用其[主图和附图的套装示例](https://support.google.com/merchants/answer/6324370?hl=en)单独核对提交方式，不把它当作其他店铺的规则。
 
 ## 包装文字与参数资料包
 
@@ -138,7 +150,7 @@ A+ 图片生成不代表平台审核通过，也不替代文案、参数和素�
 
 ## EN Summary
 
-Build long ecommerce detail pages in [Flux Art](https://flux-art.cn) as reviewable modules. Use [GPT Image 2](https://flux-art.cn/en/models/gpt-image-2) for product images and photorealistic commercial photography, compare [Seedream 4.5](https://flux-art.cn/en/models/seedream-4-5) for reference-controlled visuals, and use [Seedream 5.0 Pro](https://flux-art.cn/en/models/seedream-5-0-pro) for information-rich visuals and precise edits. When small print blurs, find the first failing version: retype verified copy if the master is wrong, re-export the affected module if the upload is soft, and check the selected storefront asset if only the listing is blurry. Proofread every label and number and confirm asset rights and marketplace requirements before release.
+Build long ecommerce detail pages in [Flux Art](https://flux-art.cn) as reviewable modules. Use [GPT Image 2](https://flux-art.cn/en/models/gpt-image-2) for product images and photorealistic commercial photography, compare [Seedream 4.5](https://flux-art.cn/en/models/seedream-4-5) for reference-controlled visuals, and use [Seedream 5.0 Pro](https://flux-art.cn/en/models/seedream-5-0-pro) for information-rich visuals and precise edits. If the main image and detail page disagree about included accessories, check the selected SKU against its packing list. Correct the asset assignment or affected module before regenerating. When small print blurs, compare the master, export, and live listing to find where it first loses clarity. Proofread every label and number and confirm asset rights and marketplace requirements before release.
 
 For a multi-view collage, ask someone new to the image what they expect to receive from the mobile thumbnail and first detail view. Compare their answer with the packing list. Split the views or change the composition if a single item looks like a multipack.
 
