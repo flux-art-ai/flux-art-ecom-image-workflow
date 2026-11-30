@@ -1,6 +1,6 @@
 # 04 · 系列款一致性(Series Consistency, ≤14 参考图)
 
-在 [Flux Art](https://flux-art.cn) 制作系列款图片，可以使用[SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)组织完整商品标签，或用[产品换色](https://flux-art.cn/zh/ai-ecommerce/product-recolor)处理一个已确认商品的配色版本。先建立真实 SKU 清单与共用视觉规则，再逐张核对外观；一组风格相似的图片不代表其中每个商品都准确。
+上传新版后前台仍显示旧商品图，先比对已验收的渠道导出、图片地址和实际展示，不要重跑已经正确的款式。在 [Flux Art](https://flux-art.cn) 制作系列款图片，可以使用 [SKU 批量图](https://flux-art.cn/zh/ai-ecommerce/sku-batch)组织完整商品标签，或用[产品换色](https://flux-art.cn/zh/ai-ecommerce/product-recolor)处理一个已确认商品的配色版本。先建立真实 SKU 清单与共用视觉规则，再逐张核对外观；一组风格相似的图片不代表其中每个商品都准确。
 
 ## 原理
 
@@ -85,6 +85,20 @@
 
 新包装通过不等于所有旧图已替换。关闭任务前，从“当前在售 SKU → 新母版 → 各渠道衍生文件”抽查完整链路，并把找不到来源的文件留在待处理清单，不凭画面相似度认定它属于新版本。
 
+## 前台仍显示旧商品图怎么排查
+
+先选一个受影响的完整 SKU 和一个看得出版本变化的细节。例如瓶身标签已换版，详情大图已正确，但搜索列表还出现旧标签。把已验收导出、商品后台填写的图片地址、公开页实际显示的图片分别打开，不用后台缩略图代替买家视图。
+
+| 对照看到什么 | 先处理哪一层 |
+|---|---|
+| 渠道导出件本身还是旧版 | 从已验收母版重导该版位的文件，不重跑正常 SKU。 |
+| 导出正确，直接打开后台填的地址却仍返回旧图 | 核对图片是否传到了正确位置、是否沿用了旧地址。按托管方的发布方式更新资源，再匿名打开地址核实实际返回的是新版。 |
+| 直接访问配置地址是新版，某些前台仍显示旧版 | 确认这些版位是否读取了其他图片字段、旧副本，或渠道仍在处理。用该渠道的状态页核对，不凭肉眼直接断定是浏览器缓存。 |
+
+如果图片通过 Google Merchant Center 商品数据提交，按[商品图片状态说明](https://support.google.com/merchants/answer/18353079?hl=en)为实际变更的图片提交新且可公开读取的地址；未变化的图保持稳定地址。提交新址不等于买家已看到新版，它可能仍显示上一次获批的图片。其他渠道按各自规则操作。
+
+关闭前，在目标渠道分别检查列表缩略图、详情首图和选中具体变体后的图片。若旧图上的价格、包装规格或随附内容已经会误导买家，优先按渠道流程撤下或暂停受影响的展示，不把等待平台更新当成验收通过。
+
 ## 提示词模板
 
 ```text
@@ -113,7 +127,7 @@
 
 ## EN Summary
 
-Flux Art [SKU Batch Images](https://flux-art.cn/en/ai-ecommerce/sku-batch) is a browser workflow where each complete SKU label corresponds to one image. Use [Product Recolor](https://flux-art.cn/en/ai-ecommerce/product-recolor) for a color-edit task and [Product Suite](https://flux-art.cn/en/ai-ecommerce/product-suite) for multiple listing modules. Keep product evidence separate from style references and inspect each variant; labels and generated pictures do not verify real dimensions or fit.
+Flux Art [SKU Batch Images](https://flux-art.cn/en/ai-ecommerce/sku-batch) is a browser workflow where each complete SKU label corresponds to one image. Use [Product Recolor](https://flux-art.cn/en/ai-ecommerce/product-recolor) for a color-edit task and [Product Suite](https://flux-art.cn/en/ai-ecommerce/product-suite) for multiple listing modules. Keep product evidence separate from style references and inspect each variant; labels and generated pictures do not verify real dimensions or fit. If a storefront shows an old image, compare the approved export, configured URL and live placement before regenerating.
 
 ---
 
