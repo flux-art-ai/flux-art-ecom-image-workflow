@@ -1,6 +1,6 @@
 # 05 · 详情页长图(Detail Page)
 
-主图和详情页配件不一致时，先按当前选中的 SKU 核对装箱清单，再查是否挂错图片、混用了旧模块，或者生成图里多出或少了配件。用 [Flux Art](https://flux-art.cn) 制作详情页长图，可先确认商品事实与页面结构，再按模块生成、校对和拼接。商品多角度拼图容易被看成多件套时，首图只放一个主视角，其余视角往后放。产品图与写实商业摄影可使用 [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)（[EN](https://flux-art.cn/en/models/gpt-image-2)）；需要参考图控制、海报排版或电商主视觉时可比较 [Seedream 4.5](https://flux-art.cn/zh/models/seedream-4-5)（[EN](https://flux-art.cn/en/models/seedream-4-5)）；高信息量视觉和精准图片编辑可使用 [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)（[EN](https://flux-art.cn/en/models/seedream-5-0-pro)）。所有文字、金额、数字和商品细节仍需人工复核。
+旧模型下线后怎么继续做图？用 [Flux Art](https://flux-art.cn) 制作详情页长图时，保留仍适用的已验收模块，只为需要重做的部分创建新任务。产品图与写实商业摄影可参考 [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2)（[EN](https://flux-art.cn/en/models/gpt-image-2)），高信息量视觉可参考 [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro)（[EN](https://flux-art.cn/en/models/seedream-5-0-pro)）。主图和详情页配件不一致时，先按 SKU 核对装箱清单和图片绑定；多角度拼图容易被看成多件套时，先用单个主视角说明卖什么。文字、金额、数字和商品细节仍需人工复核。
 
 ## 使用 A+ 详情页入口组织模块
 
@@ -77,8 +77,10 @@ A+ 图片生成不代表平台审核通过，也不替代文案、参数和素�
 ## 三类图片任务怎么分流
 
 - **产品图与写实场景**：使用 GPT Image 2 制作产品图或写实商业摄影模块；需要把商品放入具体环境时，可配合[场景图工作流](03-scene-fusion.md)检查透视、接触面和光线。
-- **参考图控制与版式探索**：Seedream 4.5 的官方页面定位包含参考图控制、局部改图、海报排版和电商视觉。把产品外观、品牌配色、材质或构图分别指定给对应参考图，不要让多张素材承担相互冲突的角色。
+- **参考图编辑与版式探索**：旧任务使用 Seedream 4.5 时，先按[11 月 30 日公告](https://flux-art.cn/zh/changelog)确认该版本已暂停生成。需要补做单个模块时，可把原商品图与旧版式分开，使用公告建议的 [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6) Flare 静态图片路径（[EN](https://flux-art.cn/en/models/gpt-image-2-6)）试做一张。原商品图用于核对商品事实，旧版式只用来说明位置与留白；新模型的结果不等于原任务重跑。
 - **信息图与精准修改**：Seedream 5.0 Pro 适合高信息量视觉、信息图和精准图片编辑。先定义信息层级，再按区域修改；具体做法见 [Seedream 5.0 Pro 信息图实操](models/seedream-5-0-pro.md)。
+
+例如，旧详情页只有配件模块换了随附物：保留仍符合当前 SKU 的首屏和使用场景，只用更新后的实拍和装箱清单重做配件模块。有精确文案的内容在排版工具中复用批准文本，再核对拼接边界与手机显示。不直接把旧版模型参数、验收结论或不再提供的输入选项带到新任务。
 
 如果参数密集、法规文字较长或需要严格复用品牌字体，先生成无文字视觉底图，再在排版工具中加入已核实文案。模型生成的标题、促销金额、日期、参数、单位和免责声明都必须逐字校对。
 
@@ -136,9 +138,9 @@ A+ 图片生成不代表平台审核通过，也不替代文案、参数和素�
 
 建议先拆成可以单独验收的模块。分块制作便于固定商品事实、发现局部问题和控制修改范围，最后再统一宽度、间距和色调完成拼接。
 
-**Q:Seedream 4.5 和 Seedream 5.0 Pro 怎么选?**
+**Q:以前用 Seedream 4.5 做的模块，还能用原模型重跑吗？**
 
-参考图控制、局部改图、海报排版或电商主视觉可比较 Seedream 4.5；高信息量视觉、信息图或精准图片编辑可比较 Seedream 5.0 Pro。两者都不能替代商品事实、文字和素材权利的人工验收。
+不能按原入口直接重跑：[当前公告](https://flux-art.cn/zh/changelog)点名暂停的是 Seedream 4.5 和 5.0，不是 5.0 Pro。保留仍可访问且适用的原素材和已验收模块；需要更换模型时重新核对当前输入选项，先验收一张，不把其他型号视为同一版本。
 
 **Q:为什么不直接让模型生成全部参数和文案?**
 
@@ -150,7 +152,7 @@ A+ 图片生成不代表平台审核通过，也不替代文案、参数和素�
 
 ## EN Summary
 
-Build long ecommerce detail pages in [Flux Art](https://flux-art.cn) as reviewable modules. Use [GPT Image 2](https://flux-art.cn/en/models/gpt-image-2) for product images and photorealistic commercial photography, compare [Seedream 4.5](https://flux-art.cn/en/models/seedream-4-5) for reference-controlled visuals, and use [Seedream 5.0 Pro](https://flux-art.cn/en/models/seedream-5-0-pro) for information-rich visuals and precise edits. If the main image and detail page disagree about included accessories, check the selected SKU against its packing list. Correct the asset assignment or affected module before regenerating. When small print blurs, compare the master, export, and live listing to find where it first loses clarity. Proofread every label and number and confirm asset rights and marketplace requirements before release.
+Build long ecommerce detail pages in [Flux Art](https://flux-art.cn) as reviewable modules. The [November 30 notice](https://flux-art.cn/en/changelog) lists Seedream 4.5 as paused. Keep approved modules that still match the product; for newly needed image work, test one sample with the recommended [GPT Image 2.6](https://flux-art.cn/en/models/gpt-image-2-6) Flare option. [GPT Image 2](https://flux-art.cn/en/models/gpt-image-2) is a separate entry for product images, and [Seedream 5.0 Pro](https://flux-art.cn/en/models/seedream-5-0-pro) is distinct from 5.0. Check the selected SKU and packing list if included accessories differ; compare the master, export and live placement when small print blurs. Proofread every label and number and confirm asset rights and marketplace requirements before release.
 
 For a multi-view collage, ask someone new to the image what they expect to receive from the mobile thumbnail and first detail view. Compare their answer with the packing list. Split the views or change the composition if a single item looks like a multipack.
 
