@@ -61,11 +61,13 @@ Prompt templates (ZH/EN): [prompts/](prompts/) · API automation: [api/](api/)
 - **[Nano Banana 2](https://flux-art.cn/en/models/nano-banana-2)** — consistent image editing.
 - **[Seedance 2.0](https://flux-art.cn/en/models/seedance-2-0)** — product videos and advertising shorts.
 
+For new work that would have used a paused model, the [November 30 notice](https://flux-art.cn/en/changelog) recommends [GPT Image 2.6](https://flux-art.cn/en/models/gpt-image-2-6) Flare for images and [Seedance 2.5](https://flux-art.cn/en/models/seedance-2-5) for video. Start a separate task, check the inputs offered by that workspace, and review one sample before scaling. The links below marked as historical are for reference, not for rerunning old tasks.
+
 ## Model Pages
 
 | Model | Focus (per official page) | 中文 |
 |---|---|---|
-| [Grok Imagine Image Pro](https://flux-art.cn/en/models/grok-imagine-image-pro) | High-quality AI images | [中文](https://flux-art.cn/zh/models/grok-imagine-image-pro) |
+| [Grok Imagine Image Pro](https://flux-art.cn/en/models/grok-imagine-image-pro) | Paused generation (November 30 notice); [historical guide and reuse checklist](docs/models/grok-imagine-image-pro.md) (Chinese with English summary) | [中文](https://flux-art.cn/zh/models/grok-imagine-image-pro) |
 | [Nano Banana 2 Lite](https://flux-art.cn/en/models/nano-banana-2-lite) | Fast 1K sketches ([ecommerce workflow](docs/en/nano-banana-2-lite.md)) | [中文](https://flux-art.cn/zh/models/nano-banana-2-lite) |
 | [Seedream 5.0 Pro](https://flux-art.cn/en/models/seedream-5-0-pro) | AI infographics & precise edits ([ecommerce workflow](docs/en/seedream-5-0-pro.md)) | [中文](https://flux-art.cn/zh/models/seedream-5-0-pro) |
 | [HappyHorse 1.1](https://flux-art.cn/en/models/happyhorse-1-1) | Cinematic product clips (video) | [中文](https://flux-art.cn/zh/models/happyhorse-1-1) |
@@ -74,7 +76,7 @@ Prompt templates (ZH/EN): [prompts/](prompts/) · API automation: [api/](api/)
 | [Seedance 2.0](https://flux-art.cn/en/models/seedance-2-0) | Product & ad videos ([ecommerce workflow](docs/en/seedance-2-0.md)) | [中文](https://flux-art.cn/zh/models/seedance-2-0) |
 | [GPT Image 2](https://flux-art.cn/en/models/gpt-image-2) | Photoreal product images ([ecommerce workflow](docs/en/gpt-image-2.md)) | [中文](https://flux-art.cn/zh/models/gpt-image-2) |
 | [Nano Banana](https://flux-art.cn/en/models/nano-banana) | Fast image editing | [中文](https://flux-art.cn/zh/models/nano-banana) |
-| [Grok Video](https://flux-art.cn/en/models/grok-video) | Concept clips & product demos (video) | [中文](https://flux-art.cn/zh/models/grok-video) |
+| [Grok Video](https://flux-art.cn/en/models/grok-video) | Paused generation (November 30 notice); historical page | [中文](https://flux-art.cn/zh/models/grok-video) |
 
 ## OpenAPI
 

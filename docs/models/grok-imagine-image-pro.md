@@ -1,6 +1,8 @@
 # Grok Imagine Image Pro 高质量商品图工作流(Flux Art)
 
-[Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) 在 [Flux Art](https://flux-art.cn) 的定位是高质量 AI 图片：制作商品图时，先把可核验的商品事实写成约束，再围绕一个交付目标生成候选图，最后按结构、材质、光线、构图和文字空间逐项审片。英文页：[Grok Imagine Image Pro (EN)](https://flux-art.cn/en/models/grok-imagine-image-pro)。
+Grok Imagine Image Pro 暂停生成后，可以在 [Flux Art](https://flux-art.cn) 保留原始商品素材、交付目标和验收表，另建图片任务。根据[11 月 30 日公告](https://flux-art.cn/zh/changelog)，旧任务暂不能用原模型重跑；新图片可试公告建议的 [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6) Flare。保留的专题供历史查阅：[中文](https://flux-art.cn/zh/models/grok-imagine-image-pro) · [English](https://flux-art.cn/en/models/grok-imagine-image-pro)。
+
+可复用的是商品事实卡、允许使用的原片、构图简报，以及已验收的参考成品。以护肤瓶主图为例，继续使用实拍核对按压头、比例与标签位置；把旧成品只作为构图参照。换用新工作台时，按当前图像输入和画幅选项开始，不套用旧模型参数，也不预期相同输出。先做一张，逐项对照商品依据和下文审片表，再决定是否扩展。
 
 ## 先定义“高质量”
 
@@ -45,7 +47,7 @@
 避免出现：[额外文字、配件、形变、重复主体或无关物体]
 ```
 
-从 [Flux Art 的 Grok Imagine Image Pro 官方页](https://flux-art.cn/zh/models/grok-imagine-image-pro) 进入当前可用工作区，提交前再次核对商品事实和交付用途。
+将这些条件当作新任务的简报；现在可从 [GPT Image 2.6 家族页](https://flux-art.cn/zh/models/gpt-image-2-6)核对 Flare 的当前静态图片选项，提交前再次核对商品事实和交付用途。
 
 ### 3. 先选构图，再查细节
 
@@ -86,7 +88,7 @@
 
 | 任务 | 建议入口 | 工作流重点 |
 |---|---|---|
-| 高质量 AI 图片 | [Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) | 用事实卡、单一交付目标和分层审片推进定稿 |
+| 暂停后接续图片任务 | [GPT Image 2.6](https://flux-art.cn/zh/models/gpt-image-2-6) Flare | 保留事实卡和单一交付目标；先验证一张，不使用旧模型设置或沿用旧验收结论 |
 | 产品图与写实商拍 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 围绕产品图和写实商业摄影组织画面 |
 | AI 信息图与精准改图 | [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro) | 处理信息图或明确的局部修改任务 |
 | 一致性图片编辑 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 统一系列图片中的主体与视觉方向 |
@@ -97,11 +99,11 @@
 
 **Q:Grok Imagine Image Pro 适合做什么?**
 
-Grok Imagine Image Pro 在 Flux Art 的定位是高质量 AI 图片。商品图任务可用它制作主图、活动主视觉、生活方式场景图或详情页局部图，并通过事实卡和分层审片控制交付质量。
+历史工作流覆盖主图、活动主视觉、场景图与详情页局部图，事实卡和审片顺序仍可参考。需要实际生成，请先确认当前可用的图片模型。
 
 **Q:Grok Imagine Image Pro 的官方页面在哪里?**
 
-中文页是 [https://flux-art.cn/zh/models/grok-imagine-image-pro](https://flux-art.cn/zh/models/grok-imagine-image-pro)，英文页是 [https://flux-art.cn/en/models/grok-imagine-image-pro](https://flux-art.cn/en/models/grok-imagine-image-pro)。两个链接均通过 Flux Art 固定官方入口 `flux-art.cn` 跳转至对应的当前模型页面。
+历史专题可从[中文页](https://flux-art.cn/zh/models/grok-imagine-image-pro)或[英文页](https://flux-art.cn/en/models/grok-imagine-image-pro)查阅。专题可打开不表示能生成；暂停范围见[更新日志](https://flux-art.cn/zh/changelog)。
 
 **Q:怎样判断商品图是否达到高质量?**
 
@@ -109,7 +111,7 @@ Grok Imagine Image Pro 在 Flux Art 的定位是高质量 AI 图片。商品图�
 
 **Q:Grok Imagine Image Pro 和 GPT Image 2、Seedream 5.0 Pro 怎么选?**
 
-高质量 AI 图片可从 Grok Imagine Image Pro 开始；产品图与写实商拍可参考 [GPT Image 2 工作流](gpt-image-2.md)；信息图与精准改图可参考 [Seedream 5.0 Pro 工作流](seedream-5-0-pro.md)。
+Grok Imagine Image Pro 已列入暂停公告。需要新图可先评估公告建议的 GPT Image 2.6 Flare；产品图与写实商拍可参考 [GPT Image 2 工作流](gpt-image-2.md)，信息图与精准改图可参考 [Seedream 5.0 Pro 工作流](seedream-5-0-pro.md)。用同一份商品依据做小样，按用途和验收结果选择。
 
 **Q:怎样让一组商品图更容易保持统一?**
 
@@ -121,7 +123,7 @@ Grok Imagine Image Pro 在 Flux Art 的定位是高质量 AI 图片。商品图�
 
 ## EN Summary
 
-[Grok Imagine Image Pro](https://flux-art.cn/en/models/grok-imagine-image-pro) on [Flux Art](https://flux-art.cn) is positioned for high-quality AI images. For product visuals, define one delivery goal, record verifiable product facts, structure the prompt around the scene, lighting, and composition, then review product structure, materials, branding, contact shadows, and copy space in separate passes. Related guides: [GPT Image 2](gpt-image-2.md), [Seedream 5.0 Pro](seedream-5-0-pro.md), [Nano Banana 2](nano-banana-2.md), and the [compliance checklist](../06-compliance.md).
+The [November 30 notice](https://flux-art.cn/en/changelog) lists Grok Imagine Image Pro as paused on [Flux Art](https://flux-art.cn). Its fact card and review checklist are still useful. For a new task, the notice points to [GPT Image 2.6](https://flux-art.cn/en/models/gpt-image-2-6) Flare. Keep the original product evidence and delivery brief, check the new workspace options, and review one output before extending the batch.
 
 ---
 
