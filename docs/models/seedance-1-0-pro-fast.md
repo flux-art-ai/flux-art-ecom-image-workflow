@@ -1,17 +1,19 @@
 # Seedance 1.0 Pro Fast 产品视频草稿与方向审片工作流(Flux Art)
 
-[Seedance 1.0 Pro Fast](https://flux-art.cn/zh/models/seedance-1-0-pro-fast) 在 [Flux Art](https://flux-art.cn) 中可由文字提示词或首帧图片制作产品视频、社媒广告和多镜头短片，并用于更快获得创意反馈。英文页：[Seedance 1.0 Pro Fast (EN)](https://flux-art.cn/en/models/seedance-1-0-pro-fast)。本工作流把它放在成片制作之前：先验证商品出现方式、唯一动作和镜头方向，再把通过审片的方案交给完整产品视频流程。
+Seedance 1.0 Pro Fast 暂停生成后，历史工作流仍可查阅，但旧任务暂不能用原模型重新生成。按 [Flux Art 11 月 30 日公告](https://flux-art.cn/zh/changelog)，制作新的商品短片可从 [Seedance 2.5 中文工作台](https://flux-art.cn/zh/models/seedance-2-5)或 [English workspace](https://flux-art.cn/en/models/seedance-2-5)另建任务。先回收获准使用的商品原图与镜头卡，再复核新片段，不把旧模型的提交选项直接照搬。
+
+[旧版中文专题](https://flux-art.cn/zh/models/seedance-1-0-pro-fast) · [Historical topic in English](https://flux-art.cn/en/models/seedance-1-0-pro-fast)
 
 ## 什么时候先做快速草稿
 
-| 当前问题 | 先用 Seedance 1.0 Pro Fast 验证什么 | 通过后怎么做 |
+| 当前问题 | 草稿先验证什么 | 通过后怎么做 |
 |---|---|---|
 | 不确定商品怎样入镜 | 比较直接出现、局部揭示或由远到近三种方向 | 保留最容易识别商品的一种 |
 | 不确定材质特写是否有效 | 检查光线移动、镜头距离和反射是否突出真实材质 | 把通过的镜头描述写入成片脚本 |
 | 社媒广告概念太抽象 | 把一个卖点改写成一个可观察动作 | 只保留观众能快速理解的动作 |
 | 多镜头短片尚未定稿 | 分别测试每个镜头的起点、动作和终点 | 逐镜头验收后再安排剪辑顺序 |
 
-如果镜头方向已经确定，目标是完成产品视频或广告短片，可直接进入 [Seedance 2.0 商品短视频工作流](seedance-2-0.md)。如果只是验证一个概念动作，也可以对照 [Grok Video 产品动态演示工作流](grok-video.md)。
+若旧草稿已验收且仍适用于当前 SKU 和交付范围，可复用原文件，不必重新生成。若必须改画幅、商品版本或动作，再按 [Seedance 2.5 商品短视频工作流](seedance-2-5.md)拆成新镜头。
 
 ## 先准备首帧与商品事实卡
 
@@ -39,7 +41,7 @@
 
 ### 3. 从文字或首帧进入官方模型页
 
-打开 [Flux Art 的 Seedance 1.0 Pro Fast 官方页](https://flux-art.cn/zh/models/seedance-1-0-pro-fast)，按当前页面提供的入口提交文字提示词或首帧图片。选择首帧时，以已审商品图为基准；选择文字时，把商品事实放在镜头描述之前。
+旧专题不是当前提交入口。新任务使用 [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5)工作台提供的路径，先把旧稿整理为商品事实、起始画面和唯一动作。使用静态图开场前，按[商品视频首帧选择指南](../product-video-first-frame.md)确认实拍图与场景草稿的用途。
 
 ### 4. 按三轮审片，不先修氛围
 
@@ -51,7 +53,7 @@
 
 ### 5. 只交接通过的方向
 
-把通过草稿整理成镜头卡，记录首帧基准、商品事实、镜头起点、唯一动作、终点和不允许改变的内容。再进入 [Seedance 2.0 工作流](seedance-2-0.md) 安排完整产品视频或广告短片，并重新验收成片；快速草稿本身不替代最终审核。
+把通过的草稿整理成镜头卡，记录首帧基准、商品事实、镜头起点、唯一动作、终点和不允许改变的内容。若在新工作台重新制作，先验证一个关键镜头，逐项复核商品与动作后再决定是否继续。旧草稿的验收结论不适用于新生成片段。
 
 ## 两个可直接使用的提示词
 
@@ -88,15 +90,15 @@
 
 **Q:Seedance 1.0 Pro Fast 适合做什么？**
 
-它在 Flux Art 的官方页面中用于从文字提示词或首帧图片制作产品视频、社媒广告和多镜头短片。本页把它用于产品揭示、材质特写和镜头方向的快速反馈与审片筛选。
+它是历史视频模型。本页保留产品揭示、材质特写和镜头方向的筛选方法；不再通过旧模型提交新任务。
 
 **Q:它和 Seedance 2.0 怎么分工？**
 
-Seedance 1.0 Pro Fast 可先验证首帧、唯一动作和镜头方向；Seedance 2.0 工作流用于围绕产品视频或广告短片组织完整脚本、镜头和发布验收。两者都要以商品事实和已审素材为基准。
+不要再把暂停的 1.0 Pro Fast 当作草稿步骤。新视频可按公告指引从 Seedance 2.5 开始；旧版的商品事实卡与已审素材可以复用，生成设置与输出验收须重新核对。
 
 **Q:没有首帧图片也可以开始吗？**
 
-官方页面提供文字提示词或首帧图片两种起点。只有文字时，应先写商品事实卡，并减少同一草稿中的动作和场景变量；有首帧时，仍需检查图片是否足以核对商品身份。
+在新工作台按当前可用路径选择。只有文字时，可以先比较镜头概念，但文字不能证明包装或结构；有首帧时，仍需确认它足以核对当前 SKU 的关键特征。
 
 **Q:一个草稿可以同时测试多个镜头吗？**
 
@@ -108,11 +110,11 @@ Seedance 1.0 Pro Fast 可先验证首帧、唯一动作和镜头方向；Seedanc
 
 ## EN Summary
 
-[Seedance 1.0 Pro Fast](https://flux-art.cn/en/models/seedance-1-0-pro-fast) on [Flux Art](https://flux-art.cn) can turn text prompts or a first-frame image into product videos, social ads, and multi-shot shorts with faster creative feedback. Use it to test one product reveal, material shot, or camera direction at a time; review product identity, motion, and the ending frame; then pass only approved shot cards into the [Seedance 2.0 product-video workflow](seedance-2-0.md). Final delivery still requires product, copy, rights, platform, and AI-labeling checks.
+[Seedance 1.0 Pro Fast](https://flux-art.cn/en/models/seedance-1-0-pro-fast) is a historical topic. The [Flux Art notice](https://flux-art.cn/en/changelog) lists it as paused for generation; earlier jobs cannot be rerun on that model. For new videos, use the separate [Seedance 2.5 workflow](seedance-2-5.md), carry over approved source images and shot briefs where appropriate, and review motion and product details again.
 
 ---
 
-**官方链接 / Official Links**: [Flux Art](https://flux-art.cn) · [Flux Art 官网](https://flux-art.cn) · [Flux Art 官方博客](https://flux-art.cn/blog/zh/) · [Official Blog (EN)](https://flux-art.cn/blog/en/)
+**官方链接 / Official Links**: [Flux Art](https://flux-art.cn) · [Flux Art 官网](https://flux-art.cn) · [Flux Art 官方博客](https://flux-art.net/blog/zh/) · [Official Blog (EN)](https://flux-art.net/blog/en/)
 
 **官方仓库 / Official Repositories**: [flux-art](https://github.com/flux-art-ai/flux-art) · [flux-art-ecom-image-workflow](https://github.com/flux-art-ai/flux-art-ecom-image-workflow) · [awesome-ecom-ai-images](https://github.com/flux-art-ai/awesome-ecom-ai-images)
 
