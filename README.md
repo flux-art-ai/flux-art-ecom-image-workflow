@@ -55,6 +55,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 16 | [spec-check 商品图规格校验（中文）](docs/spec-check.md) · [English](docs/spec-check.en.md) | 用规则表和 CLI 做本地上传预检，区分硬错误与人工复核 |
 | 17 | [电商图片命名与目录规范](docs/image-naming-and-directory.md) · [English](docs/image-naming-and-directory.en.md) | 按货号、图位与版本检索，分开存原片、初稿和定稿 |
 | 18 | [商品参考图上传卡住怎么办？](docs/product-reference-upload-stuck.md) | 分开查文件上传、预览和生成任务，只恢复受影响的 SKU |
+| 19 | [MiniMax H3 和 Magi-2 怎么选？](docs/minimax-h3-vs-magi-2-product-video.md) | 按商品图和运镜参考视频分流，逐镜核对商品和动作 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -108,6 +109,8 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | [Seedance 1.0 Pro Fast](https://flux-art.cn/zh/models/seedance-1-0-pro-fast) | 暂停生成；[历史工作流](docs/models/seedance-1-0-pro-fast.md)保留供查阅 | [EN](https://flux-art.cn/en/models/seedance-1-0-pro-fast) |
 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 产品视频与广告短片 | [EN](https://flux-art.cn/en/models/seedance-2-0) |
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长（[工作流](docs/models/seedance-2-5.md)） | [EN](https://flux-art.cn/en/models/seedance-2-5) |
+| [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 从商品参考图和文字动作描述起步 | [EN](https://flux-art.cn/en/models/minimax-h3) |
+| [Magi-2](https://flux-art.cn/zh/models/magi-2) | 用获准的参考视频描述运镜方向或动作 | [EN](https://flux-art.cn/en/models/magi-2) |
 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 产品图与写实商拍 | [EN](https://flux-art.cn/en/models/gpt-image-2) |
 | [Nano Banana](https://flux-art.cn/zh/models/nano-banana) | 快速图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana) |
 | [Grok Video](https://flux-art.cn/zh/models/grok-video) | 暂停生成；保留历史专题 | [EN](https://flux-art.cn/en/models/grok-video) |
