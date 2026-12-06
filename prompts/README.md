@@ -10,6 +10,8 @@
 
 需要评审提示词改动、先用少量 SKU 对比、再保留可回退版本时，参阅[提示词当代码管：目录、版本与回滚](../docs/prompt-as-code.md) · [English](../docs/prompt-as-code.en.md)。
 
+需要搭建最小模板库时，参阅[电商提示词模板库：结构、命名与复用](../docs/ecommerce-prompt-template-structure-and-use.md) · [English](../docs/ecommerce-prompt-template-structure-and-use.en.md)，包含四段模板、受控词表、对比记录和渲染语法说明。
+
 ## white-background 白底图
 
 ```text
