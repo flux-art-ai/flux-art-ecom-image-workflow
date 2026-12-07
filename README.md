@@ -58,6 +58,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 19 | [MiniMax H3 和 Magi-2 怎么选？](docs/minimax-h3-vs-magi-2-product-video.md) | 按商品图和运镜参考视频分流，逐镜核对商品和动作 |
 | 20 | [电商图片批量生成流水线](docs/ecommerce-image-batch-pipeline-reference.md) · [English](docs/ecommerce-image-batch-pipeline-reference.en.md) | CSV 输入、任务续跑、结果校验和版本归档 |
 | 21 | [商品图横竖版怎么交付？](docs/product-image-responsive-handoff.md) | 绑定桌面和手机版位，核对实际加载文件与页面裁切 |
+| 22 | [Nano Banana 2.1 参考图颜色不一致怎么办？](docs/nano-banana-2-1-reference-color-conflict.md) | 确认同 SKU 颜色基准，再分别使用细节、场景参考和单图对照 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
