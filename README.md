@@ -60,6 +60,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 21 | [商品图横竖版怎么交付？](docs/product-image-responsive-handoff.md) | 绑定桌面和手机版位，核对实际加载文件与页面裁切 |
 | 22 | [Nano Banana 2.1 参考图颜色不一致怎么办？](docs/nano-banana-2-1-reference-color-conflict.md) | 确认同 SKU 颜色基准，再分别使用细节、场景参考和单图对照 |
 | 23 | [A+ 详情页商品对比图怎么做？](docs/a-plus-product-comparison.md) | 同系列多型号分栏，按数据选择原生对比表或图片，并检查手机端 |
+| 24 | [HappyWan 商品视频时长怎么选？](docs/models/happywan-product-video-duration.md) | 按买家要看清的动作定时长，区分连续镜头和可拆镜头 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -115,6 +116,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长（[工作流](docs/models/seedance-2-5.md)） | [EN](https://flux-art.cn/en/models/seedance-2-5) |
 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 从商品参考图和文字动作描述起步 | [EN](https://flux-art.cn/en/models/minimax-h3) |
 | [Magi-2](https://flux-art.cn/zh/models/magi-2) | 用获准的参考视频描述运镜方向或动作 | [EN](https://flux-art.cn/en/models/magi-2) |
+| [HappyWan](https://flux-art.cn/zh/models/happywan) | 支持文字、图片、音频和视频参考；先验证商品动作，再按需求选择时长 | [EN](https://flux-art.cn/en/models/happywan) |
 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 产品图与写实商拍 | [EN](https://flux-art.cn/en/models/gpt-image-2) |
 | [Nano Banana](https://flux-art.cn/zh/models/nano-banana) | 快速图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana) |
 | [Grok Video](https://flux-art.cn/zh/models/grok-video) | 暂停生成；保留历史专题 | [EN](https://flux-art.cn/en/models/grok-video) |
