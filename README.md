@@ -61,6 +61,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 22 | [Nano Banana 2.1 参考图颜色不一致怎么办？](docs/nano-banana-2-1-reference-color-conflict.md) | 确认同 SKU 颜色基准，再分别使用细节、场景参考和单图对照 |
 | 23 | [A+ 详情页商品对比图怎么做？](docs/a-plus-product-comparison.md) | 同系列多型号分栏，按数据选择原生对比表或图片，并检查手机端 |
 | 24 | [HappyWan 商品视频时长怎么选？](docs/models/happywan-product-video-duration.md) | 按买家要看清的动作定时长，区分连续镜头和可拆镜头 |
+| 25 | [Nano Banana 3 商品图拆层怎么交付？](docs/nano-banana-3-product-layers.md) | 区分透明 PNG、独立素材和可编辑源稿，到接收方工具验收 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
