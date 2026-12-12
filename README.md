@@ -63,6 +63,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 24 | [HappyWan 商品视频时长怎么选？](docs/models/happywan-product-video-duration.md) | 按买家要看清的动作定时长，区分连续镜头和可拆镜头 |
 | 25 | [Nano Banana 3 商品图拆层怎么交付？](docs/nano-banana-3-product-layers.md) | 区分透明 PNG、独立素材和可编辑源稿，到接收方工具验收 |
 | 26 | [GPT Image 2 商品前后对比图怎么做？](docs/gpt-image-2-product-before-after.md) | 用同一商品的两张实拍证明差异，按统一机位、尺度和移动端版位验收 |
+| 27 | [Nano Banana 3 8K 商品图怎么选？](docs/nano-banana-3-8k-product-images.md) | 先用低分辨率定构图；按交付宽高、裁切范围和商品实拍决定是否升档 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -78,6 +79,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 快速写实产品方向筛选 | [Z-Image Turbo](https://flux-art.cn/zh/models/z-image-turbo) | 用快速写实图片草图判断构图、场景与光线,通过后再进入产品图定稿（[实操工作流](docs/models/z-image-turbo.md)） |
 | 产品图、写实商业摄影 | [GPT Image 2](https://flux-art.cn/zh/models/gpt-image-2) | 适合先锁定商品事实,再制作白底图、场景图或主视觉 |
 | 新的图片生成或参考图编辑候选 | [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1) | 页面列出最高 4K；先用同一商品资料做代表样本，核对商品结构、文字与未修改区域 |
+| 大幅商品静态图或细节裁切 | [Nano Banana 3](https://flux-art.cn/zh/models/nano-banana-3) · [EN](https://flux-art.cn/en/models/nano-banana-3) | 有 1K 至 8K 预设；以裁切后实际像素和实物核对决定用途 |
 | 系列款一致性图片编辑 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 用一致性编辑扩展同系列版本;需要组合素材时可使用 Flux Art 多图融合 |
 | 暂停旧版后制作产品视频草稿 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 先用同一商品和一个关键镜头试做；参阅[产品视频工作流](docs/models/seedance-2-5.md)。Seedance 1.0 Pro Fast 已列入[暂停公告](https://flux-art.cn/zh/changelog)，原任务不能用该模型重跑 |
 | 产品视频、广告短片 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 先确定单一卖点、镜头顺序与验收条件,再生成短片 |
