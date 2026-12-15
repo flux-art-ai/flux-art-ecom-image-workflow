@@ -65,6 +65,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 26 | [GPT Image 2 商品前后对比图怎么做？](docs/gpt-image-2-product-before-after.md) | 用同一商品的两张实拍证明差异，按统一机位、尺度和移动端版位验收 |
 | 27 | [Nano Banana 3 8K 商品图怎么选？](docs/nano-banana-3-8k-product-images.md) | 先用低分辨率定构图；按交付宽高、裁切范围和商品实拍决定是否升档 |
 | 28 | [Seedance 2.5 Flash 商品运镜](docs/models/seedance-2-5-flash-product-camera.md) | 先用文字说明方向；需要复用片段节奏时再加参考视频 |
+| 29 | [Nano Banana 2.1 参考图上传后旋转怎么办？](docs/nano-banana-2-1-reference-orientation.md) | 区分手机照片方向、上传预览、下载成品和店铺版位 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
