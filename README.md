@@ -69,6 +69,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 30 | [GPT Image 2 商品图接口数量不对怎么办？](docs/gpt-image-2-product-port-count.md) | 从同 SKU 实拍判断是版位遮挡、错用参考还是生成稿增减接口 |
 | 31 | [Nano Banana 2.1 商品图液位变了怎么办？](docs/nano-banana-2-1-product-fill-level.md) | 区分瓶身反光、拍摄视差和生成改动；无法保留真实液面时改用实拍 |
 | 32 | [SKU 批量图同色不同容量怎么做？](docs/sku-batch-same-color-capacity.md) | 共用布景和版式，分开做各款实拍、规格和店铺选项验收 |
+| 33 | [GPT Image 2 商品细节图怎么做？](docs/gpt-image-2-product-detail-closeup.md) | 根据原片细节选择裁切、补拍或背景编辑，再核对详情页实显 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
