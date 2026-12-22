@@ -71,6 +71,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 32 | [SKU 批量图同色不同容量怎么做？](docs/sku-batch-same-color-capacity.md) | 共用布景和版式，分开做各款实拍、规格和店铺选项验收 |
 | 33 | [GPT Image 2 商品细节图怎么做？](docs/gpt-image-2-product-detail-closeup.md) | 根据原片细节选择裁切、补拍或背景编辑，再核对详情页实显 |
 | 34 | [Nano Banana 2.1 商品日夜场景图怎么做？](docs/nano-banana-2-1-product-day-night-scenes.md) | 共用同一实拍，日景和夜景分开编辑，逐张核对真实商品 |
+| 35 | [Seedream 5.5 商品换背景怎么选参考图？](docs/models/seedream-5-5-product-background.md) | 先用单张商品实拍；需要复用布景才加图，排查道具或商品结构被带入 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -118,6 +119,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | [Grok Imagine Image Pro](https://flux-art.cn/zh/models/grok-imagine-image-pro) | 暂停生成；[历史工作流](docs/models/grok-imagine-image-pro.md)保留供查阅 | [EN](https://flux-art.cn/en/models/grok-imagine-image-pro) |
 | [Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite) | 快速 1K 草图 | [EN](https://flux-art.cn/en/models/nano-banana-2-lite) |
 | [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro) | AI 信息图与精准改图 | [EN](https://flux-art.cn/en/models/seedream-5-0-pro) |
+| [Seedream 5.5](https://flux-art.cn/zh/models/seedream-5-5) | 已有实拍用图片编辑，先验证商品，再按需加布景参考 | [EN](https://flux-art.cn/en/models/seedream-5-5) |
 | [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1) | 电影感产品短片（[实操工作流](docs/models/happyhorse-1-1.md)） | [EN](https://flux-art.cn/en/models/happyhorse-1-1) |
 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 一致性图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana-2) |
 | [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1) | 图片生成与编辑，最高 4K；检查当前页面设置与代表样本（[网页、API 与 MCP 入口辨析](https://github.com/flux-art-ai/flux-art/blob/main/articles/nano-banana-2-1-access-and-mcp.md)） | [EN](https://flux-art.cn/en/models/nano-banana-2-1) |
