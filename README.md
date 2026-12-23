@@ -72,6 +72,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 33 | [GPT Image 2 商品细节图怎么做？](docs/gpt-image-2-product-detail-closeup.md) | 根据原片细节选择裁切、补拍或背景编辑，再核对详情页实显 |
 | 34 | [Nano Banana 2.1 商品日夜场景图怎么做？](docs/nano-banana-2-1-product-day-night-scenes.md) | 共用同一实拍，日景和夜景分开编辑，逐张核对真实商品 |
 | 35 | [Seedream 5.5 商品换背景怎么选参考图？](docs/models/seedream-5-5-product-background.md) | 先用单张商品实拍；需要复用布景才加图，排查道具或商品结构被带入 |
+| 36 | [Seedance 2.6 和 2.6 Flash 怎么选？](docs/models/seedance-2-6-vs-flash-product-video.md) | 先定分辨率与参考素材；用同一对商品首尾帧核对中间动作 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -128,6 +129,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | [Seedance 2.0](https://flux-art.cn/zh/models/seedance-2-0) | 产品视频与广告短片 | [EN](https://flux-art.cn/en/models/seedance-2-0) |
 | [Seedance 2.5](https://flux-art.cn/zh/models/seedance-2-5) | 商品图驱动的短视频、视频编辑与延长（[工作流](docs/models/seedance-2-5.md)） | [EN](https://flux-art.cn/en/models/seedance-2-5) |
 | [Seedance 2.5 Flash](https://flux-art.cn/zh/models/seedance-2-5-flash) | 文字试镜和参考视频驱动的商品运镜（[素材职责与验收](docs/models/seedance-2-5-flash-product-camera.md)） | [EN](https://flux-art.cn/en/models/seedance-2-5-flash) |
+| [Seedance 2.6](https://flux-art.cn/zh/models/seedance-2-6) · [2.6 Flash](https://flux-art.cn/zh/models/seedance-2-6-flash) | [商品短片选型](docs/models/seedance-2-6-vs-flash-product-video.md)：按交付分辨率和素材走对应入口 | [2.6 EN](https://flux-art.cn/en/models/seedance-2-6) · [Flash EN](https://flux-art.cn/en/models/seedance-2-6-flash) |
 | [MiniMax H3](https://flux-art.cn/zh/models/minimax-h3) | 从商品参考图和文字动作描述起步 | [EN](https://flux-art.cn/en/models/minimax-h3) |
 | [Magi-2](https://flux-art.cn/zh/models/magi-2) | 用获准的参考视频描述运镜方向或动作 | [EN](https://flux-art.cn/en/models/magi-2) |
 | [HappyWan](https://flux-art.cn/zh/models/happywan) | 支持文字、图片、音频和视频参考；先验证商品动作，再按需求选择时长 | [EN](https://flux-art.cn/en/models/happywan) |
