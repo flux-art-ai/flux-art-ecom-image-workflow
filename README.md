@@ -74,6 +74,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 35 | [Seedream 5.5 商品换背景怎么选参考图？](docs/models/seedream-5-5-product-background.md) | 先用单张商品实拍；需要复用布景才加图，排查道具或商品结构被带入 |
 | 36 | [Seedance 2.6 和 2.6 Flash 怎么选？](docs/models/seedance-2-6-vs-flash-product-video.md) | 先定分辨率与参考素材；用同一对商品首尾帧核对中间动作 |
 | 37 | [商品批量抠图怎么选主体？](docs/batch-product-cutout-subject-selection.md) | 区分自动识别、全局指定与单独指定；出错时只重做该图 |
+| 38 | [商品图智能点选误选怎么修？](docs/product-smart-selection-spill.md) | 提交前纠正误选和漏选；被道具挡住的商品结构另找原片 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
