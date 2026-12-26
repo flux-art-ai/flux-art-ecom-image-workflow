@@ -75,6 +75,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 36 | [Seedance 2.6 和 2.6 Flash 怎么选？](docs/models/seedance-2-6-vs-flash-product-video.md) | 先定分辨率与参考素材；用同一对商品首尾帧核对中间动作 |
 | 37 | [商品批量抠图怎么选主体？](docs/batch-product-cutout-subject-selection.md) | 区分自动识别、全局指定与单独指定；出错时只重做该图 |
 | 38 | [商品图智能点选误选怎么修？](docs/product-smart-selection-spill.md) | 提交前纠正误选和漏选；被道具挡住的商品结构另找原片 |
+| 39 | [商品图扩图：方图改横幅](docs/product-banner-outpaint.md) | 背景向一侧续画，先校验商品与接缝，再添加文案；原图裁掉的商品细节不靠扩图补齐 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
