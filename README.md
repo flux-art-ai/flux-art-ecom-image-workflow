@@ -76,6 +76,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 37 | [商品批量抠图怎么选主体？](docs/batch-product-cutout-subject-selection.md) | 区分自动识别、全局指定与单独指定；出错时只重做该图 |
 | 38 | [商品图智能点选误选怎么修？](docs/product-smart-selection-spill.md) | 提交前纠正误选和漏选；被道具挡住的商品结构另找原片 |
 | 39 | [商品图扩图：方图改横幅](docs/product-banner-outpaint.md) | 背景向一侧续画，先校验商品与接缝，再添加文案；原图裁掉的商品细节不靠扩图补齐 |
+| 40 | [Muse Image 2.0 商品与灯光参考](docs/models/muse-image-2-0.md) | 先用同 SKU 实拍和文字做基线，按需加空景灯光参考，再核对材质与颜色 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
@@ -124,6 +125,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | [Nano Banana 2 Lite](https://flux-art.cn/zh/models/nano-banana-2-lite) | 快速 1K 草图 | [EN](https://flux-art.cn/en/models/nano-banana-2-lite) |
 | [Seedream 5.0 Pro](https://flux-art.cn/zh/models/seedream-5-0-pro) | AI 信息图与精准改图 | [EN](https://flux-art.cn/en/models/seedream-5-0-pro) |
 | [Seedream 5.5](https://flux-art.cn/zh/models/seedream-5-5) | 已有实拍用图片编辑，先验证商品，再按需加布景参考 | [EN](https://flux-art.cn/en/models/seedream-5-5) |
+| [Muse Image 2.0](https://flux-art.cn/zh/models/muse-image-2-0) | 图片生成和参考图编辑；商品样貌和光线分别取证 | [EN](https://flux-art.cn/en/models/muse-image-2-0) |
 | [HappyHorse 1.1](https://flux-art.cn/zh/models/happyhorse-1-1) | 电影感产品短片（[实操工作流](docs/models/happyhorse-1-1.md)） | [EN](https://flux-art.cn/en/models/happyhorse-1-1) |
 | [Nano Banana 2](https://flux-art.cn/zh/models/nano-banana-2) | 一致性图片编辑 | [EN](https://flux-art.cn/en/models/nano-banana-2) |
 | [Nano Banana 2.1](https://flux-art.cn/zh/models/nano-banana-2-1) | 图片生成与编辑，最高 4K；检查当前页面设置与代表样本（[网页、API 与 MCP 入口辨析](https://github.com/flux-art-ai/flux-art/blob/main/articles/nano-banana-2-1-access-and-mcp.md)） | [EN](https://flux-art.cn/en/models/nano-banana-2-1) |
