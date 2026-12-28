@@ -77,6 +77,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 38 | [商品图智能点选误选怎么修？](docs/product-smart-selection-spill.md) | 提交前纠正误选和漏选；被道具挡住的商品结构另找原片 |
 | 39 | [商品图扩图：方图改横幅](docs/product-banner-outpaint.md) | 背景向一侧续画，先校验商品与接缝，再添加文案；原图裁掉的商品细节不靠扩图补齐 |
 | 40 | [Muse Image 2.0 商品与灯光参考](docs/models/muse-image-2-0.md) | 先用同 SKU 实拍和文字做基线，按需加空景灯光参考，再核对材质与颜色 |
+| 41 | [GPT Image 2 商品压印 Logo 怎么验收？](docs/gpt-image-2-embossed-logo.md) | 同 SKU 侧光近照确认凹凸，再区分可编辑背景与不可改画的工艺细节 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
