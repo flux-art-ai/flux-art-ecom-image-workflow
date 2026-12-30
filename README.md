@@ -79,6 +79,7 @@ SKU 批量图已有网页入口，不需要先写代码才能开始；它的标�
 | 40 | [Muse Image 2.0 商品与灯光参考](docs/models/muse-image-2-0.md) | 先用同 SKU 实拍和文字做基线，按需加空景灯光参考，再核对材质与颜色 |
 | 41 | [GPT Image 2 商品压印 Logo 怎么验收？](docs/gpt-image-2-embossed-logo.md) | 同 SKU 侧光近照确认凹凸，再区分可编辑背景与不可改画的工艺细节 |
 | 42 | [A+ 详情页商品爆炸图怎么做？](docs/a-plus-product-exploded-view.md) | 用同款资料检验装配关系；只说明随箱内容时改用实拍配件图 |
+| 43 | [Nano Banana 2.1 包包内衬图怎么做？](docs/nano-banana-2-1-bag-lining.md) | 同款开口照负责内袋位置，近照负责开合细节；不从画面估容量 |
 
 提示词模板(中英对照): [prompts/](prompts/) · OpenAPI 自动化: [api/](api/)
 
